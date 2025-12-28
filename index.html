@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy New Year 2026</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="celebration-container">
+    <img src="Kitty.gif" alt="Kitty" class="kitty-gif hidden">
+    <img src="Unicorn.gif" alt="Unicorn" class="Unicorn-gif hidden">
+    <img src="Heart.gif" alt="Heart" class="Heart-gif hidden">
+    <img src="Ribbon.gif" alt="Ribbon" class="Ribbon-gif hidden">
+    <img src="Cloud.gif" alt="Cloud" class="Cloud-gif hidden">
+
+    <div id="yearText">2026!</div>
+    <div id="preText">YOU'VE MADE IT TO</div>
+    <button id="celebrateBtn">CLICK FOR A SURPRISE </button>
+      <div id="finalMessage" class="finalMessage">Happy New Year Potchi! </div>
+
+      <div class="choices">
+        <div id="box1" class="choice-box">Open Card 1</div>
+        <div id="box2" class="choice-box">Open Card 2</div>
+      </div>
+
+      <div id="overlay" class="overlay"></div>
+
+      <div id="card1" class="card" role="dialog" aria-hidden="true">
+        <button class="close-card" data-target="card1">×</button>
+        <h3>Card 1</h3>
+        <p>This is the first surprise!</p>
+      </div>
+
+      <div id="card2" class="card" role="dialog" aria-hidden="true">
+        <button class="close-card" data-target="card2">×</button>
+        <h3>Card 2</h3>
+        <p>This is the second surprise!</p>
+      </div>
+  </div>
+  
+
+
+  <script src="script.js"></script>
+</body>
+</html>
